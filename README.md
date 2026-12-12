@@ -73,6 +73,7 @@ The General Data Protection Regulation (GDPR) is a regulation on data protection
 * [Data protection around the world](https://www.cnil.fr/en/data-protection-around-the-world) - (CNIL) Map of the level of data protection in each country. 
 * [Data Protection Laws of the world](https://www.dlapiperdataprotection.com/) - (DLA Piper) Compare data protection laws around the world.
 * [Comparison of Consent Management Platforms](https://github.com/JermainKroot/best-consent-management-platforms) - Hands-on comparison of 9 platforms.
+* [geo-consent](https://github.com/AnvionixLabs/geo-consent) - Open-source cookie banner and Google Consent Mode v2 that asks for consent first in the EEA, UK, Switzerland and Quebec, and honours Global Privacy Control.
 * [disclosedby](https://disclosedby.com) - Dated record of the subprocessor lists software companies publish under art. 28, with what changed and when; open JSON, Markdown and an MCP server.
 
 ## Data Protection Authorities (art. 51 -59)
